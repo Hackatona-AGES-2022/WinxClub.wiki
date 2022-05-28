@@ -1,0 +1,11 @@
+Iniciamos a gerência do projeto definindo objetivos e requisitos o que nos levou a criação de EAP.
+
+![EAP](https://user-images.githubusercontent.com/88353815/170820421-4a192144-f2de-4f6c-8f85-5c2565a67163.jpg)
+
+Após a definição do projeto decidimos, então, a repartição do grupo em backend, frontend e engenharia de requisitos/suporte. Cada participante do grupo exercendo uma parte do projeto para conseguirmos finalizá-lo no tempo estimado (24 horas).
+
+A definição dos requisitos nos ajudou a montar as Users Stories para entender as necessidades do usuário que utilizará o website desenvolvido.
+![User Stories](https://user-images.githubusercontent.com/88353815/170820642-ede3f53e-8e0f-4a40-9d0d-0c9d450473ae.jpeg)
+
+
+Definimos também a linguagem de programação do backend como Java, do frontend como REACT e do Banco de Dados, SQL.
