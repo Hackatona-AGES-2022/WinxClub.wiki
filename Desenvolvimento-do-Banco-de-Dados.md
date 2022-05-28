@@ -8,5 +8,11 @@ Para implementar o banco de dados usamos **PostgreSQL**, usamos o framework **JP
 O Banco de dados se trata de apenas uma tabela, contendo o cadastro dos imigrantes.
 Para cadastrar um imigrante usamos a rota /cadastro. A imagem do imigrante não é salva no Banco de Dados.
 
+Rotas:
+/cadastros  - Cadastro de imigrante
+/cadastros/file?id= - Upa imagem com parâmetros
+/cadastros/file/{id} - get da imagem
+
+
  
 
