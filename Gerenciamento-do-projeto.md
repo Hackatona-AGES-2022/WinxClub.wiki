@@ -12,6 +12,6 @@ Definimos também a linguagem de programação do backend como Java, do frontend
 
 Para entendermos melhor como as classes funcionariam fizemos prototypes no Figma: https://www.figma.com/file/3f2PGShr16GPRsAip62ZPt/Untitled?node-id=0%3A1
 
-E a seguir está o diagrama de classes do projeto
+E a seguir está o diagrama de classes do projeto:
 ![image](https://user-images.githubusercontent.com/89216919/170843403-10aeec84-8acc-4e9c-9c8b-ce81e05d18db.png)
 
