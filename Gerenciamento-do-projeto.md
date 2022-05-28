@@ -9,3 +9,5 @@ A definição dos requisitos nos ajudou a montar as Users Stories para entender 
 
 
 Definimos também a linguagem de programação do backend como Java, do frontend como REACT e do Banco de Dados, SQL.
+
+Para entendermos melhor como as classes funcionariam fizemos prototypes no Figma: https://www.figma.com/file/3f2PGShr16GPRsAip62ZPt/Untitled?node-id=0%3A1
