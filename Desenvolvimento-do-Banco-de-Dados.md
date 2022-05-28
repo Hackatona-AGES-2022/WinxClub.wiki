@@ -12,6 +12,11 @@ Rotas:
 /cadastros  - Cadastro de imigrante
 /cadastros/file?id= - Upa imagem com parâmetros
 /cadastros/file/{id} - get da imagem
+/upBar/pesquisa?pesquisa - retorna uma lista de imigrantes com o parâmetro pesquisado
+/upBar/sair - desconecta da conta
+/home/login?email - loga com a conta do e-mail passado por parâmetro
+/home/exDestaque - retorna uma lista com os imigrantes em destaque do site
+/home/exPerfil - retorna uma referência para o perfil logado atualmente
 
 
  
